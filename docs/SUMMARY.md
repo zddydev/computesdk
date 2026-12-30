@@ -136,6 +136,7 @@
   * [Uno](providers/uno.md)
   * [Upstash](providers/upstash.md)
   * [Vercel](providers/vercel.md)
+  * [zddy](providers/zddy.md)
 * [Routing and provider selection](guides/routing.md)
 * [Accounts and authentication](getting-started/authentication.md)
 * [Pricing and billing](guides/billing.md)

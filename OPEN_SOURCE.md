@@ -89,6 +89,7 @@ Install provider packages and pass instances into `compute.setConfig`:
 | **Tensorlake** | `TENSORLAKE_API_KEY` | Stateful MicroVM sandboxes |
 | **Uno** | `UNO_API_KEY` (optional `UNO_REGION`) | Full Linux Firecracker microVMs for agents and builds, US High-end region |
 | **Upstash** | `UPSTASH_BOX_API_KEY` | Ephemeral and persistent sandboxes |
+| **zddy** | `ZDDY_API_KEY` | Hardware-isolated Linux microVM sandboxes with snapshots, hibernation, volumes, preview URLs, and isolated Chromium browser sessions |
 | **Vercel** | `VERCEL_TOKEN` or `VERCEL_OIDC_TOKEN` | Serverless functions |
 
 ## Configuration
@@ -339,6 +340,8 @@ npm install @computesdk/tensorlake       # Tensorlake provider
 npm install @computesdk/uno              # Uno provider
 npm install @computesdk/upstash          # Upstash provider
 npm install @computesdk/vercel           # Vercel provider
+npm install @computesdk/zddy             # zddy microVM sandboxes
+npm install @computesdk/zddy-browser     # zddy Browser Cloud (isolated Chromium)
 ```
 
 You can also use a provider's callable form directly, bypassing `compute.setConfig`:
@@ -413,6 +416,8 @@ See individual provider READMEs for details:
 - **[@computesdk/uno](./packages/uno)** - Full Linux Firecracker microVMs (systemd, apt, sudo) for agents and builds, with a US High-end region
 - **[@computesdk/upstash](./packages/upstash)** - Ephemeral and persistent sandboxes
 - **[@computesdk/vercel](./packages/vercel)** - Serverless functions
+- **[@computesdk/zddy](./packages/zddy)** - Hardware-isolated Linux microVM sandboxes with sub-second cold boot, snapshots, hibernation, volumes, and HTTPS port previews
+- **[@computesdk/zddy-browser](./packages/zddy-browser)** - Isolated Chromium microVM browser sessions over authenticated CDP
 
 ## Building Custom Providers
 

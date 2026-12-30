@@ -1,0 +1,67 @@
+{
+  "name": "@computesdk/zddy-browser",
+  "version": "0.1.0",
+  "description": "zddy browser provider for ComputeSDK - isolated Chromium microVM cloud sessions over authenticated CDP",
+  "author": "zddy",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "clean": "rimraf dist",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest watch",
+    "test:coverage": "vitest run --coverage",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint"
+  },
+  "keywords": [
+    "computesdk",
+    "zddy",
+    "chromium",
+    "microvm",
+    "browser",
+    "headless",
+    "cdp",
+    "playwright",
+    "puppeteer",
+    "provider"
+  ],
+  "dependencies": {
+    "@computesdk/provider": "workspace:*",
+    "computesdk": "workspace:*"
+  },
+  "devDependencies": {
+    "@computesdk/test-utils": "workspace:*",
+    "@types/node": "^20.0.0",
+    "@vitest/coverage-v8": "^1.0.0",
+    "eslint": "^8.37.0",
+    "playwright-core": "^1.40.0",
+    "rimraf": "^5.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^1.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/computesdk/computesdk.git",
+    "directory": "packages/zddy-browser"
+  },
+  "homepage": "https://zddy.dev",
+  "bugs": {
+    "url": "https://github.com/computesdk/computesdk/issues"
+  }
+}
